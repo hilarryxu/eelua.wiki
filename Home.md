@@ -84,10 +84,6 @@ Command0=1,toggle_type(-1),${AppPath}\plugin\eelua.dll,dofile,eelua\autoload\ctr
 
 在激活上面模式下按 <kbd>C+b</kbd> 键会执行脚本 eelua\autoload\ctrlp\init.lua 中的 `toggle_type("-1")` 函数，上述配置中函数以及函数参数都是可选的，并且以 `^^` 分隔开。
 
-## 总结
-
-命令行、脚本文件、快捷键、模式这几个相互结合可以实现复杂的功能，比如自带的 ctrlp 插件。
-
 ## 自带的一些 lua 库
 
 除了 luajit 本身的功能，插件还通过 ffi 封装了一些 windows api，简要说明如下：
@@ -102,4 +98,9 @@ eelua\
   wininet.lua     # 封装 wininet 网络库（未完成）
 ```
 
+你也可以自己通过 ffi 封装其他库来调用，甚至可以自行编译第三方扩展库加进来（需要的头文件和库安装包里已经带了）。
+
+## 总结
+
+命令行、脚本文件、快捷键、模式以及lua扩展库这几个相互结合可以实现复杂的功能，比如自带的 ctrlp 插件。
 
